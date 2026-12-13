@@ -9,7 +9,9 @@
   <a href="docs/MCP.md"><img src="assets/mcp.svg" alt="Local MCP"></a>
 </p>
 
-![The studio showing a flight from Jeddah to Rotterdam in landscape format](assets/studio.png)
+**Watch the showcase**
+
+https://github.com/user-attachments/assets/15484b1e-a49b-4aad-91ac-b615d4a0b518
 
 ## Make your first video
 
@@ -20,7 +22,7 @@ You’ll need Windows 10 or 11 (64-bit), [Node.js 22.13 or newer](https://nodejs
 3. Press the play button to try the flight from Jeddah to Rotterdam. Change either city or add a stop. Under **Text & labels**, choose English, Arabic, or both.
 4. Click **Export video**. Follow the export in **Library** or open the `output` folder.
 
-The default video is six seconds long, in portrait at 1080 × 1920 and 60 fps. For the widescreen view above, choose **16:9** in the **Video** tab.
+The default video is six seconds long, in portrait at 1080 × 1920 and 60 fps. For a widescreen video, choose **16:9** in the **Video** tab.
 
 <p lang="ar" dir="rtl">للبدء، شغّل <bdi>setup.bat</bdi> مرة واحدة، ثم افتح <bdi>launch.bat</bdi> واختر «العربية» أعلى الصفحة. يمكنك تغيير لغة أسماء المدن داخل الفيديو بشكل مستقل عن لغة الواجهة.</p>
 
