@@ -1,0 +1,1 @@
+{ "name": "YouTube (16:9, 8 s)", "nameAr": "يوتيوب (16:9، 8 ث)", "request": { "aspectRatio": "16:9", "resolution": "1080p", "fps": 60, "duration": 8, "quality": "high", "safeZone": "youtube", "format": "mp4" } }

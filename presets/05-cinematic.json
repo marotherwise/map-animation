@@ -1,0 +1,1 @@
+{ "name": "Cinematic (10 s, calm camera)", "nameAr": "سينمائي (10 ث، كاميرا هادئة)", "request": { "duration": 10, "quality": "cinematic", "cameraStyle": "calm", "fps": 60, "format": "mp4" } }

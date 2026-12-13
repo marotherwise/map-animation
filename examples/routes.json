@@ -1,0 +1,19 @@
+{
+  "defaults": {
+    "theme": "maps",
+    "duration": 6,
+    "language": "en"
+  },
+  "routes": [
+    {
+      "from": "London",
+      "to": "Paris"
+    },
+    {
+      "from": "Riyadh",
+      "to": "Dubai",
+      "theme": "vox",
+      "language": "ar"
+    }
+  ]
+}

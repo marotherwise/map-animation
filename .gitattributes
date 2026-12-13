@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+assets/fonts/OFL-IBMPlexSansArabic.txt -text whitespace=cr-at-eol
+*.png binary
+*.jpg binary
+*.ttf binary
+*.woff2 binary
+*.pmtiles binary
+*.mbtiles binary
+*.sqlite binary

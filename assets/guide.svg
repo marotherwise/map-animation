@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="127" height="38">
+  <rect width="127" height="38" rx="12" fill="#18324a"/>
+  <path transform="translate(3 -5)" d="M12 18q3-2 6 0 3-2 6 0v11q-3-2-6 0-3-2-6 0zM18 18v11" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+  <text x="38" y="24" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">User guide</text>
+</svg>

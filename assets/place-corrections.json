@@ -1,0 +1,9 @@
+{
+  "about": "Reviewed city points that replace the GeoNames point. Each was flagged by scripts/audit-places.ts (more than 8 km from the OpenStreetMap place node of the same city) and checked by hand: the GeoNames point lies in a suburb, the OSM node at the recognised centre. Applied by packages/geo-engine/city-search.ts. Flagged cities whose centre is genuinely ambiguous (for example Muscat's old town versus its modern centre) are left on GeoNames.",
+  "source": "OpenStreetMap place nodes in the installed Protomaps tiles, (c) OpenStreetMap contributors, ODbL 1.0",
+  "corrections": [
+    { "geonameId": 292223, "name": "Dubai", "geonames": [55.30927, 25.07725], "lngLat": [55.2921, 25.2646], "km": 20.8, "reason": "GeoNames point is in the southern suburbs; the OSM node is at Dubai Creek (Deira / Bur Dubai), the historic and commercial centre." },
+    { "geonameId": 1566083, "name": "Ho Chi Minh City", "geonames": [106.62965, 10.82302], "lngLat": [106.7171, 10.774], "km": 11.0, "reason": "GeoNames point is in Tan Binh near the airport; the OSM node is in District 1, the city centre." },
+    { "geonameId": 11611609, "name": "Sagamihara", "geonames": [139.24167, 35.56707], "lngLat": [139.3732, 35.5713], "km": 11.9, "reason": "GeoNames point is in the mountainous west of the municipality; the OSM node is at the urban centre near the city hall." }
+  ]
+}

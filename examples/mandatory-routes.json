@@ -1,0 +1,155 @@
+{
+  "defaults": {
+    "duration": 6,
+    "aspectRatio": "9:16",
+    "fps": 60,
+    "language": "ar",
+    "format": "mp4"
+  },
+  "routes": [
+    {
+      "from": "Jeddah",
+      "to": "Makkah",
+      "theme": "realistic",
+      "output": "jeddah-makkah-realistic.mp4"
+    },
+    {
+      "from": "Jeddah",
+      "to": "Makkah",
+      "theme": "maps",
+      "output": "jeddah-makkah-maps.mp4"
+    },
+    {
+      "from": "Jeddah",
+      "to": "Makkah",
+      "theme": "vox",
+      "output": "jeddah-makkah-vox.mp4"
+    },
+    {
+      "from": "Makkah",
+      "to": "Madinah",
+      "theme": "realistic",
+      "output": "makkah-madinah-realistic.mp4"
+    },
+    {
+      "from": "Makkah",
+      "to": "Madinah",
+      "theme": "maps",
+      "output": "makkah-madinah-maps.mp4"
+    },
+    {
+      "from": "Makkah",
+      "to": "Madinah",
+      "theme": "vox",
+      "output": "makkah-madinah-vox.mp4"
+    },
+    {
+      "from": "Riyadh",
+      "to": "Dubai",
+      "theme": "realistic",
+      "output": "riyadh-dubai-realistic.mp4"
+    },
+    {
+      "from": "Riyadh",
+      "to": "Dubai",
+      "theme": "maps",
+      "output": "riyadh-dubai-maps.mp4"
+    },
+    {
+      "from": "Riyadh",
+      "to": "Dubai",
+      "theme": "vox",
+      "output": "riyadh-dubai-vox.mp4"
+    },
+    {
+      "from": "Jeddah",
+      "to": "Istanbul",
+      "theme": "realistic",
+      "output": "jeddah-istanbul-realistic.mp4"
+    },
+    {
+      "from": "Jeddah",
+      "to": "Istanbul",
+      "theme": "maps",
+      "output": "jeddah-istanbul-maps.mp4"
+    },
+    {
+      "from": "Jeddah",
+      "to": "Istanbul",
+      "theme": "vox",
+      "output": "jeddah-istanbul-vox.mp4"
+    },
+    {
+      "from": "Amman",
+      "to": "Aqaba",
+      "theme": "realistic",
+      "output": "amman-aqaba-realistic.mp4"
+    },
+    {
+      "from": "Amman",
+      "to": "Aqaba",
+      "theme": "maps",
+      "output": "amman-aqaba-maps.mp4"
+    },
+    {
+      "from": "Amman",
+      "to": "Aqaba",
+      "theme": "vox",
+      "output": "amman-aqaba-vox.mp4"
+    },
+    {
+      "from": "London",
+      "to": "Paris",
+      "theme": "realistic",
+      "output": "london-paris-realistic.mp4"
+    },
+    {
+      "from": "London",
+      "to": "Paris",
+      "theme": "maps",
+      "output": "london-paris-maps.mp4"
+    },
+    {
+      "from": "London",
+      "to": "Paris",
+      "theme": "vox",
+      "output": "london-paris-vox.mp4"
+    },
+    {
+      "from": "New York",
+      "to": "Tokyo",
+      "theme": "realistic",
+      "output": "new-york-tokyo-realistic.mp4"
+    },
+    {
+      "from": "New York",
+      "to": "Tokyo",
+      "theme": "maps",
+      "output": "new-york-tokyo-maps.mp4"
+    },
+    {
+      "from": "New York",
+      "to": "Tokyo",
+      "theme": "vox",
+      "output": "new-york-tokyo-vox.mp4"
+    },
+    {
+      "from": "Sydney",
+      "to": "Los Angeles",
+      "theme": "realistic",
+      "output": "sydney-los-angeles-realistic.mp4"
+    },
+    {
+      "from": "Sydney",
+      "to": "Los Angeles",
+      "theme": "maps",
+      "output": "sydney-los-angeles-maps.mp4"
+    },
+    {
+      "from": "Sydney",
+      "to": "Los Angeles",
+      "theme": "vox",
+      "output": "sydney-los-angeles-vox.mp4"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "map-animation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Make animated route maps on Windows with offline maps and English or Arabic labels.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "bin": {
+    "map-animation": "bin/map-animation.mjs"
+  },
+  "scripts": {
+    "cli": "tsx apps/cli/main.ts",
+    "studio": "tsx apps/studio/server/main.ts",
+    "studio:dev": "vite --config apps/studio/vite.config.ts",
+    "studio:build": "vite build --config apps/studio/vite.config.ts",
+    "data:setup": "tsx scripts/setup-data.ts",
+    "data:verify": "tsx apps/cli/main.ts data verify",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:offline": "tsx tests/offline/offline-acceptance.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test:visual": "vitest run --config vitest.visual.config.ts",
+    "test:studio": "tsx scripts/studio-smoke.ts",
+    "test:all": "vitest run && vitest run --config vitest.visual.config.ts && tsx tests/offline/offline-acceptance.ts",
+    "bench": "tsx scripts/benchmark.ts",
+    "sheet": "tsx scripts/contact-sheet.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.548",
+    "@remotion/player": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@turf/bbox": "7.5.1",
+    "@turf/boolean-point-in-polygon": "7.5.1",
+    "geographiclib-geodesic": "2.2.0",
+    "maplibre-gl": "6.21.0",
+    "mediabunny": "1.66.0",
+    "pmtiles": "4.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "sharp": "0.35.6",
+    "tsx": "4.23.15"
+  },
+  "devDependencies": {
+    "@types/geojson": "7946.0.16",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "7.0.2",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  }
+}
