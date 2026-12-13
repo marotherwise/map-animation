@@ -13,6 +13,8 @@
 
 https://github.com/user-attachments/assets/15484b1e-a49b-4aad-91ac-b615d4a0b518
 
+If this helped you make a video, you can [support my work on GitHub](https://github.com/sponsors/marotherwise).
+
 ## Make your first video
 
 You’ll need Windows 10 or 11 (64-bit), [Node.js 22.13 or newer](https://nodejs.org/), and about 3 GB of free space plus room for your videos.
