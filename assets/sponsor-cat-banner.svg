@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="92" viewBox="0 0 560 92" role="img" aria-labelledby="title desc">
+  <title id="title">Keep the maps moving. Sponsor on GitHub.</title>
+  <desc id="desc">A ginger cat reaches for a pink map pin.</desc>
+  <rect x=".75" y=".75" width="558.5" height="90.5" rx="20" fill="#fff2f3" stroke="#edc7cf" stroke-width="1.5"/>
+
+  <path d="M13 64c13-15 26-18 38-15s14 15 29 16c12 1 22-10 32-11s18 4 25 1" fill="none" stroke="#dca7b7" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 5"/>
+  <ellipse cx="67" cy="77" rx="42" ry="5" fill="#efd5d8"/>
+
+  <g stroke="#482c38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M51 70c-14 3-25-4-27-12-1-4 0-7 3-8 3-1 5 1 5 4 1 5 7 8 17 6" fill="#edab82"/>
+    <path d="M42 68c0-10 7-17 21-20 14-3 28 2 34 11l7-6c5-4 12 1 7 6l-13 12c-4 3-10 5-17 5H52c-6 0-10-3-10-8Z" fill="#ffcda5"/>
+    <path d="M67 75c-3-3-2-6 2-8 2-1 5-1 9-1" fill="none"/>
+    <path d="M53 59c1 3 3 5 5 6m-10-3c1 3 2 4 4 5" fill="none" stroke="#c57b61" stroke-width="1.5"/>
+    <path d="M61 43c0-5 2-9 6-12l-1-10c0-2 2-3 4-2l10 7c4-1 8-1 12 0l9-7c2-1 4 0 4 2l-1 12c3 4 5 8 5 12 0 11-9 17-24 17-14 0-24-7-24-19Z" fill="#ffd9b9"/>
+    <path d="m70 25 1 7 5-3Zm29 0-1 7-4-3Z" fill="#e99cac" stroke="none"/>
+    <path d="M83 29l1 5m6-5-1 5" fill="none" stroke="#c57b61" stroke-width="1.6"/>
+    <ellipse cx="74" cy="49" rx="3" ry="1.8" fill="#efa2ad" stroke="none"/>
+    <ellipse cx="102" cy="47" rx="3" ry="1.8" fill="#efa2ad" stroke="none"/>
+    <path d="M76 44q3-4 6-1m11-1q3-4 6-1m-14 6 3 2 2-2m-2 2q0 4-4 3m4-3q1 3 4 2" fill="none" stroke-width="1.6"/>
+    <path d="m67 47-5-1m5 4-4 1m42-6 5-2m-4 5 5-1" fill="none" stroke-width="1.2"/>
+  </g>
+
+  <path d="M137 27c0 7-10 16-10 16s-10-9-10-16a10 10 0 1 1 20 0Z" fill="#e9709c" stroke="#60233e" stroke-width="1.6"/>
+  <circle cx="127" cy="27" r="3.15" fill="#fff2f3"/>
+  <path d="M115 45l-4-1m6 4-3 3M36 29v8m-4-4h8" fill="none" stroke="#aa5072" stroke-width="1.4" stroke-linecap="round"/>
+
+  <text x="156" y="41" fill="#40212e" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Keep the maps moving</text>
+  <text x="156" y="63" fill="#764459" font-family="Segoe UI, Arial, sans-serif" font-size="13">Support Map Animation</text>
+
+  <rect x="401" y="27" width="140" height="38" rx="12" fill="#72264c"/>
+  <text x="416" y="51" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Sponsor on GitHub</text>
+  <path d="M525 43l4 3-4 3" fill="none" stroke="#ffc6df" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
