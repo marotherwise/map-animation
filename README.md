@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/15484b1e-a49b-4aad-91ac-b615d4a0b518
 
 If Map Animation saved you some editing time, sponsoring helps me keep it free and make it better.
 
-<a href="https://github.com/sponsors/marotherwise"><img src="assets/sponsor-cat-banner.svg" width="560" height="92" alt="Keep the maps moving. Sponsor on GitHub."></a>
+<a href="https://github.com/sponsors/marotherwise"><img src="assets/sponsor-calico.webp" width="680" alt="Keep the maps moving. Sponsor on GitHub."></a>
 
 ## Make your first video
 
