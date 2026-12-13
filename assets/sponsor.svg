@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="104" height="38" viewBox="0 0 104 38" role="img" aria-label="Sponsor">
-  <rect width="104" height="38" rx="12" fill="#18324a"/>
-  <path d="M20 26l-6.4-6.1a4 4 0 0 1 5.6-5.7l.8.8.8-.8a4 4 0 0 1 5.6 5.7z" fill="none" stroke="#ffa6d5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
-  <text x="36" y="24" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">Sponsor</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="203" height="54" viewBox="0 0 203 54" role="img" aria-label="Sponsor on GitHub">
+  <rect x=".5" y=".5" width="202" height="53" rx="16" fill="#ffd8eb" stroke="#eda9cd"/>
+  <path d="M27 37l-8.4-7.9a5.5 5.5 0 0 1 7.6-7.9l.8.8.8-.8a5.5 5.5 0 0 1 7.6 7.9Z" fill="#a81e65"/>
+  <text x="49" y="33" fill="#501436" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Sponsor on GitHub</text>
 </svg>
