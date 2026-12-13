@@ -13,7 +13,9 @@
 
 https://github.com/user-attachments/assets/15484b1e-a49b-4aad-91ac-b615d4a0b518
 
-If this helped you make a video, you can [support my work on GitHub](https://github.com/sponsors/marotherwise).
+If Map Animation saved you some editing time, sponsoring helps me keep it free and make it better.
+
+[![Sponsor on GitHub](assets/sponsor.svg)](https://github.com/sponsors/marotherwise)
 
 ## Make your first video
 
